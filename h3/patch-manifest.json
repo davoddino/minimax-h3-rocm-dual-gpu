@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "base_commit": "344b43989e8c56b5bb4a66cf028c834192ab59dd",
+  "patch": {
+    "path": "patches/comfyui-344b439-h3-dual-rocm-exact.patch",
+    "bytes": 339099,
+    "sha256": "14494b632232001875ca0d23b8e9d8e9ba228aacbea2ab4c63e1392d4a2946b2"
+  },
+  "result_files": {
+    "comfy/ldm/minimax/model.py": "8ad87fd95e3b79a0d0849194cf7430368ce4d5c39901f662c56670b5df20b192",
+    "comfy/ldm/minimax/tensor_parallel.py": "a03285d15dcfc9778439bd539de24c97592b7e8b47f3a4431e75efa0d9589260",
+    "comfy/ldm/minimax/tensor_parallel_direct_loader.py": "914d4f50434ac1d7670883e5edb711fa4a437d3c1e4d46475e33bc7b598a16aa",
+    "comfy/ldm/minimax/tensor_parallel_loader.py": "aebcdef1691e7863ba897ee2e8f7e93cf38e3ba517d817930a52dd335095e09d",
+    "comfy/ldm/minimax/vae_pair_loader.py": "5aefae59bda91c38eb2c9de82a98c0799133293ea27ef2b37a23b5189a993ada",
+    "comfy/ldm/minimax/vae_pair_phase.py": "660685cbfd5443d3a85850c08748ee0249a3b0556d22ac67ab775ead9373d890",
+    "comfy/ldm/minimax/vae_pair_runtime.py": "6175876654da507efcb3552066046bede73d62fc64fb858802808c8892323396",
+    "comfy/model_base.py": "1aa529f4f3d939bde9bc839fb05da2b2d4fae988b083644ea52c560bc8f8460a",
+    "comfy/model_management.py": "6c2a9e116d17e106128e5c1b3d07c02f4c94d9bfb182ac62569e63fe22ed5f96",
+    "comfy/model_patcher.py": "f3b48a0b20a2b9aba9a334aa1656d611406170537c204a2f4ff1f722493dbee7",
+    "comfy/sample.py": "074bedd965e9714e40f54709e23013be5693ea3123bb6ceafd177cc29355d8c9",
+    "comfy/sd.py": "de50621034267843e044495e47a3b19b31962a84f2d3362dd2ab140677954475",
+    "comfy/text_encoders/minimax_h3_direct_loader.py": "4082d82b37d87679cfb3ad1a65d929c1407d837ce04128464a839b279c18af29",
+    "comfy_extras/nodes_custom_sampler.py": "d83f2bef00200eff9d9552247576f58c8e5d48d32258db2ab64a5c628aac6f71",
+    "comfy_extras/nodes_minimax_h3.py": "af0334f087bbb7d676cd4bf7853eabe63898767ac6dece3de0466e937de6662a",
+    "comfy_extras/nodes_minimax_h3_encoder_lifecycle.py": "619bdc9e1a5121011359aca5a4d4eb5e5828a14894f03e4c344b689e0cfbaaa4",
+    "comfy_extras/nodes_minimax_h3_t2va_5f.py": "81220dbbaa5525efe13f1fce92e5f2943c7af89a918d033f959ce9815e5dd3d4",
+    "latent_preview.py": "22fdafd724d8e3076e0c4843904d55ec3cedb2d130310769ba8059ff65353ebf",
+    "nodes.py": "d20579c17b94fab0c39445c51229040b6706c16e93b939f31f5714182f07ff19"
+  }
+}

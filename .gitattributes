@@ -1,0 +1,2 @@
+# The exact runtime patch intentionally preserves upstream whitespace.
+h3/patches/*.patch whitespace=-blank-at-eol,-blank-at-eof

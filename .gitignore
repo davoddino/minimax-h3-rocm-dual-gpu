@@ -1,0 +1,30 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.so
+*.log
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Model weights, generated media and large intermediates never belong here.
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+*.mp4
+*.mov
+*.mkv
+*.png
+*.wav
+scratch/
+renders/
+
+# Local configuration may contain private paths.
+.env
+.env.*
+!.env.example
+local-*.json

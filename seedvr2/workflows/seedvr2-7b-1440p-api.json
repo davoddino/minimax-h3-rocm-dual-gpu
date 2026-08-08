@@ -1,0 +1,122 @@
+{
+  "prompt": {
+    "1": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "seedvr2_ema_vae_fp16.safetensors"
+      }
+    },
+    "2": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "seedvr2_7b_fp16.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "3": {
+      "class_type": "LoadVideo",
+      "inputs": {
+        "file": "__SEGMENT_FILE__"
+      }
+    },
+    "4": {
+      "class_type": "GetVideoComponents",
+      "inputs": {
+        "video": ["3", 0]
+      }
+    },
+    "5": {
+      "class_type": "ImageScale",
+      "inputs": {
+        "image": ["4", 0],
+        "upscale_method": "lanczos",
+        "width": 2560,
+        "height": 1440,
+        "crop": "center"
+      }
+    },
+    "6": {
+      "class_type": "SeedVR2Preprocess",
+      "inputs": {
+        "resized_images": ["5", 0]
+      }
+    },
+    "7": {
+      "class_type": "VAEEncodeTiled",
+      "inputs": {
+        "pixels": ["6", 0],
+        "vae": ["1", 0],
+        "tile_size": 512,
+        "overlap": 128,
+        "temporal_size": 64,
+        "temporal_overlap": 8
+      }
+    },
+    "8": {
+      "class_type": "SeedVR2TemporalChunk",
+      "inputs": {
+        "latent": ["7", 0],
+        "temporal_overlap": 1,
+        "chunking_mode": "auto"
+      }
+    },
+    "9": {
+      "class_type": "SeedVR2Conditioning",
+      "inputs": {
+        "model": ["2", 0],
+        "vae_conditioning": ["8", 0]
+      }
+    },
+    "10": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": ["2", 0],
+        "seed": 42,
+        "steps": 1,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "positive": ["9", 0],
+        "negative": ["9", 1],
+        "latent_image": ["8", 0],
+        "denoise": 1.0
+      }
+    },
+    "11": {
+      "class_type": "SeedVR2TemporalMerge",
+      "inputs": {
+        "latents": ["10", 0],
+        "temporal_overlap": ["8", 1]
+      }
+    },
+    "12": {
+      "class_type": "VAEDecodeTiled",
+      "inputs": {
+        "samples": ["11", 0],
+        "vae": ["1", 0],
+        "tile_size": 512,
+        "overlap": 128,
+        "temporal_size": 64,
+        "temporal_overlap": 8
+      }
+    },
+    "13": {
+      "class_type": "SeedVR2PostProcessing",
+      "inputs": {
+        "images": ["12", 0],
+        "original_resized_images": ["5", 0],
+        "color_correction_method": "none"
+      }
+    },
+    "14": {
+      "class_type": "SaveImageAdvanced",
+      "inputs": {
+        "images": ["13", 0],
+        "filename_prefix": "__OUTPUT_PREFIX__",
+        "format": "png",
+        "format.bit_depth": "16-bit",
+        "format.input_color_space": "sRGB"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "torch-kilo48"
+version = "0.0.1"
+description = "Fail-closed HIP VMM PyTorch backend for KILO48"
+requires-python = ">=3.12"

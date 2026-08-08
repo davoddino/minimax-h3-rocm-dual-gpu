@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "status": "cpu-static-tested-not-runtime-revalidated",
+  "packaged": {
+    "runner": {
+      "path": "seedvr2_upscale.py",
+      "bytes": 38079,
+      "sha256": "94bb87707c233b47ed112c97b142abd12c11d77eeca6d942f8029a426a18c213"
+    },
+    "workflow": {
+      "path": "workflows/seedvr2-7b-1440p-api.json",
+      "bytes": 2672,
+      "sha256": "793acf91d76b261f4c7eeae53f0d6c74d8a78353c6ebce841120f630d9b57fe8"
+    }
+  },
+  "originating_runtime_evidence": {
+    "runner_sha256": "ea3a58a5381d75fcb6baaf79ece9eec52795dafff180bb4c9ae3661cfd7d91a0",
+    "workflow_sha256": "d5aae29db4b3ae8a255495e56a064f47cd0bd1227e87885f3f18177672babeea"
+  }
+}

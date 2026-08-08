@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "observed_dso_not_included": {
+    "name": "_C.cpython-312-x86_64-linux-gnu.so",
+    "sha256": "264baf4f65dacbe0a3d2365f7882391b2396b193f27398c6d4f84ae36b14320e"
+  },
+  "files": {
+    "sharder/minimax_h3_authorized_dit_seal.py": "7ccf07c1e388eb113c848b8c14e9169eb36b7db58f652893427ee50e3e861279",
+    "sharder/minimax_h3_direct_slice_plan_build_only.py": "2d36757f65a2047f2d5bfe63e65074477f01a39bfce53984688121d4413cbaa0",
+    "sharder/minimax_h3_tp_loader_build_only.py": "1e68e7b6e8c7cb56e3aa3d80c3c0c55f713d3b565b60621a34c75730a0324b86",
+    "sharder/minimax_h3_tp_rank_sharder.py": "acf8bb0d3c5e322d6eb7a8ae3943a63c880baf323b7a2cf7eaf7d951503b4d21",
+    "torch_kilo48/csrc/backend.cpp": "9b98b760763c5295c6adeb449db96e5464b2cff1edfc3ea5a14848c145dc9aae",
+    "torch_kilo48/csrc/kernels.h": "1a91be450875fc711d7569870a233ad791b9ee889c88eb60ce6f935353601d98",
+    "torch_kilo48/csrc/kernels.hip": "50b3e040e9ed4608c5dcd4be1b98a2c78d9ea7cac908159a3a8ffaeefd4183f9",
+    "torch_kilo48/pyproject.toml": "6cf404c51c75383ea18e4d55e739ca9c72a49f793b3f943647a580ea19227437",
+    "torch_kilo48/setup.py": "a7d5f1fcf74aa3e2708301c163bc9e4fc9c18010d637cf0a9d5ad745c79a45a2",
+    "torch_kilo48/torch_kilo48/__init__.py": "5db01f7f66c73f1cc0afe791c2a36844c110c5eaa28c2897907d2f4f38af35c4",
+    "torch_kilo48/torch_kilo48/device.py": "3ae29cf9506abed7070e1a043af595f3540a38eee341078e9a00f0f5db06c46f",
+    "torch_kilo48/torch_kilo48/gguf_header.py": "713b7d2b0ed53c6ac4dac789f741d05bd731d3d9e61b99a81b0d3ec504f5c4e8",
+    "torch_kilo48/torch_kilo48/ltx_loader.py": "278dfddef235b0436a4fcf0caf7fa22e314d36f1bd495694f565fe3fa4356693",
+    "torch_kilo48/torch_kilo48/safetensors.py": "ee2d299fe23e6589e71d7bd39f40bc63c189f288a8df5f06b671a9dee0f0ea72"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "status": "observed-runtime-contract-not-a-bundled-executable",
+  "quality_canary": {
+    "included": false,
+    "reason": "the exact canary is machine-specific and contains private deployment paths and controller assumptions",
+    "bytes": 30714,
+    "sha256": "5eaa4e536201331d120624fda4dc0cf2689a7933f1a0caf5bd6d76d221be3287"
+  },
+  "environment_gate": {
+    "included": false,
+    "sha256": "f4a84f2ddf280fad6e9a71a4c7fddb37737e49dbf2cc124f7e96c374fc816cc8"
+  },
+  "orchestrator_defaults": {
+    "width": 608,
+    "height": 352,
+    "frames": 5,
+    "steps": 20
+  },
+  "quality_canary_overrides": {
+    "width": 1344,
+    "height": 768,
+    "frames": 124,
+    "steps": 20,
+    "seed": 1101,
+    "prompt_sha256": "f284b4e9de59104079baac4e9f2cbe7ce33ea555ed4fdcbb5e516f0403761685"
+  },
+  "entrypoint": {
+    "name": "_execute_unpublished_t2va_5f",
+    "public": false,
+    "registered_comfyui_node": false
+  },
+  "comfyui_arguments": [
+    "--gpu-only",
+    "--disable-pinned-memory",
+    "--disable-async-offload",
+    "--reserve-vram",
+    "1",
+    "--use-pytorch-cross-attention"
+  ],
+  "admission_contract": "exclusive-kilo48-run-v1",
+  "native_artifact_sha256": "4b8880c0fd9b5c333f307dc0489674232dbbd492f7182bd81a0a643194ec14b2"
+}
